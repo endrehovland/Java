@@ -1,0 +1,74 @@
+import java.lang.Math.*;
+import java.util.Scanner;
+
+
+public class OppgaveG {
+
+	public static void main(String[] args) {
+		
+		int n = 4;
+		int rest = n % 2;
+		
+		if (rest == 0) { 
+		
+		 System.out.println("Tallet er et partall");
+		 } else { 
+		  System.out.println("Tallet er et oddetal");
+		 }
+		 
+		 
+		int dn = 4; 
+		String dNamn = "";
+		
+		switch(dn) { 
+		    case 1:
+		        dNamn = "Mandag";
+		        break;
+		    case 2:
+		        dNamn = "Tirsdag";
+		        break;
+		    case 3:
+		        dNamn = "Onsdag";
+		        break;
+		    case 4: 
+		        dNamn = "Torsdag";
+		        break;
+		    case 5: 
+		        dNamn = "Fredag";
+		        break;
+		    case 6:
+		        dNamn = "Lørdag";
+		        break;
+		    case 7:
+		        dNamn = "Søndag";
+		        break;
+		        default:
+		            dNamn = "Ulovleg";
+		}
+		
+		System.out.println(dNamn);
+		
+		
+		
+		
+		Scanner in = new Scanner(System.in);
+		
+		System.out.print("Skriv et tall");
+		
+		
+		int tall1 = in.nextInt();
+		int tall2 = in.nextInt();
+		int tall3 = in.nextInt();
+		int tall4 = in.nextInt();
+		
+		
+		int minste = Math.min(Math.min(tall1,tall2), Math.min(tall3, tall4));
+		System.out.println("Det minste tallet er " + minste );
+		
+		in.close();
+		
+		
+		
+
+	}
+}
